@@ -1,0 +1,2 @@
+Per a fer el personal acces token he anat a settings, a sota, l'última opció, developer settings i a l'opció personal acces token i fem clic a generate new token. 
+En alguns moments he tingut "problemes" a l'hora de fer l'estil css de les pàgines per a centrar els objectes, ja que hi ha diverses maneres de fer-ho, però han sigut solucionats sense cap complicació consultant per internet.
