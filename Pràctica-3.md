@@ -1,0 +1,1 @@
+He afegit el boto per tornar a l'index.html i he modificat el codi per a que tingui en compte el nombre de cartes i la dificultat, però la part de dificultat nomès pot agafar la dificultat, però no fa res al respecte.
